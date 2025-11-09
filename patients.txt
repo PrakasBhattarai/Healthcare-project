@@ -1,0 +1,17 @@
+John Smith,72,High Blood Pressure
+  Amlodipine,5mg,08:00
+  Aspirin,100mg,21:00
+
+Sita Sharma,65,Diabetes
+  Metformin,500mg,09:00
+  Insulin,20 units,18:00
+
+David Nguyen,58,Cholesterol
+  Atorvastatin,10mg,22:00
+
+Prakash Thapa,70,Arthritis
+  Ibuprofen,400mg,07:00
+  Paracetamol,500mg,13:00
+
+Rabin,45,Brain Health
+  Panadol,500mg,05:00
